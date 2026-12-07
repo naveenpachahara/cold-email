@@ -1,0 +1,5 @@
+node_modules/
+.env
+.localdb/
+.localdata/
+data/founders_checked.csv

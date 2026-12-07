@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap');
+:root{--ink:#1E2B28;--deep:#12342E;--green:#0F5C4D;--gold:#E9A23B;--bg:#F4F6F3;--line:#DCE3DE;--muted:#5B6B66}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Public Sans',system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:1.4rem 1rem 3rem}
+h2,h3,.brand{font-family:'Bricolage Grotesque',sans-serif;color:var(--deep);letter-spacing:-.02em;margin:.2rem 0 .8rem}
+h3{margin-top:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.brand{font-size:1.7rem;font-weight:700;margin:0;display:flex;align-items:center;gap:.5rem}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #FBEFD6}
+.muted{color:var(--muted);font-size:.92rem;margin:.2rem 0}
+.badge{font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px;background:#fff}
+nav{display:flex;gap:.4rem;flex-wrap:wrap;margin:1rem 0 1.4rem}
+nav a{display:flex;align-items:center;gap:.5rem;padding:.4rem .9rem .4rem .5rem;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:#fff}
+nav a i{font-style:normal;font-size:.8rem;width:22px;height:22px;border-radius:50%;background:#E1F0EA;color:var(--green);display:grid;place-items:center;font-weight:600}
+nav a.on{background:var(--green);color:#fff;border-color:var(--green)}nav a.on i{background:#fff}
+.cols{display:grid;grid-template-columns:3fr 2fr;gap:1.5rem}
+@media(max-width:700px){.cols{grid-template-columns:1fr}.brand{font-size:1.35rem}.row{flex-direction:column}}
+.card,.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin-bottom:.7rem}
+.card:hover{border-color:#B9C9C0}
+label{display:block;font-size:.9rem;margin:.6rem 0;color:var(--muted)}
+input,select,textarea{width:100%;padding:.55rem .7rem;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink);margin-top:.2rem}
+textarea{min-height:280px;line-height:1.5}
+button{background:var(--green);color:#fff;border:0;border-radius:10px;padding:.5rem 1.1rem;font:inherit;font-weight:500;cursor:pointer;margin:.4rem .4rem .4rem 0}
+button:hover{background:#0B463B}button.ghost{background:#fff;color:var(--green);border:1px solid var(--green)}button.ghost:hover{background:#F0F7F4}
+button:disabled{opacity:.55;cursor:wait}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.chip{display:inline-block;background:#E1F0EA;color:var(--green);border-radius:999px;padding:2px 11px;font-size:.84rem;font-weight:500;margin:0 6px 6px 0}
+.chip.gold{background:#FBEFD6;color:#7A4E07}
+.bar{height:6px;background:#E3E9E5;border-radius:6px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--gold)}
+.row{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
+.filters{display:flex;gap:.6rem;margin:.6rem 0 1rem}.filters input{flex:2}.filters select{flex:1}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--green);font-weight:500}
+.stats{display:flex;gap:1rem;margin-bottom:1rem}.stats .card{flex:1;text-align:center;margin:0}.stats b{font-size:1.7rem;display:block;font-family:'Bricolage Grotesque',sans-serif;color:var(--deep)}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px}
+td,th{padding:.55rem .7rem;text-align:left;border-bottom:1px solid var(--line);font-size:.95rem}th{color:var(--muted);font-weight:500}
+.empty{text-align:center;padding:2rem 1rem}
+#toast{position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);background:var(--deep);color:#fff;padding:.6rem 1.1rem;border-radius:10px;opacity:0;pointer-events:none;transition:.25s;max-width:90vw}
+#toast.show{opacity:1;transform:translate(-50%,0)}#toast.bad{background:#8A2C1F}
+
+@media(max-width:700px){td,th{padding:.45rem .5rem;font-size:.88rem}.stats b{font-size:1.3rem}.filters{flex-direction:column}}
